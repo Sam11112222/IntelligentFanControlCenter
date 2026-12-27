@@ -104,3 +104,9 @@ change-held-packages python3-tk python3-smbus
 ◦ 推荐通过 raspi-confg 确保I2C和系统环境正确配置
 ◦ 若遇系统异常，可通过 sudo apt-get install --reinstall python3-tk python3-smbus 修复
 以上内容聚焦核心功能，明确了强制安装系统依赖的命令，并保留了 GitHub 用户名和项目链接，适- 合发布到你的仓库中。
+
+## ☕ 支持一下 / Donate
+
+如果这个项目对你有帮助，欢迎请我喝杯咖啡 ☕
+
+- **Wise**: https://wise.com/pay/me/augustinec105
